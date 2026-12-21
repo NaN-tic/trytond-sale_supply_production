@@ -112,7 +112,7 @@ class ChangeQuantity(Wizard):
                 self.start.new_quantity - self.start.current_quantity,
                 sale_line.unit))
 
-        sale_change_quantity = SaleChangeLineQuantity(self._session_id)
+        sale_change_quantity = SaleChangeLineQuantity()
         sale_change_quantity.start.sale = sale_line.sale
         sale_change_quantity.start.line = sale_line
         sale_change_quantity.start.current_quantity = sale_line.quantity
