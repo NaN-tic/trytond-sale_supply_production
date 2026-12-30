@@ -148,3 +148,15 @@ msgstr ""
 msgctxt "view:sale.sale:"
 msgid "Productions"
 msgstr "Producciones"
+
+msgctxt "model:production.change_quantity.start,name:"
+msgid "Change Production Quantity - Start"
+msgstr "Inicio del cambio de la cantidad de producción"
+
+msgctxt "wizard_button:production.change_quantity,start,end:"
+msgid "Cancel"
+msgstr "Cancelar"
+
+msgctxt "wizard_button:production.change_quantity,start,modify:"
+msgid "Modify"
+msgstr "Modificar"
